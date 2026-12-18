@@ -12,7 +12,7 @@ Pod::Spec.new do |s|
                 Copyright (C) 2020-2026 LINE Plus Corp. All rights reserved.
                 LICENSE
               }
-  s.authors = { 'LINE Planet' => 'dl_next_voip@linecorp.com' }
+  s.authors = { 'LINE Planet' => 'ml-planet-contact@linecorp.com' }
   
   s.source = { :git => 'https://github.com/line/planet-kit-apple.git', :tag => s.version }
   s.vendored_frameworks = 'Frameworks/PlanetKit.xcframework'
